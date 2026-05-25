@@ -1,0 +1,10 @@
+{
+    "model_name": "CNN_LSTM",
+    "accuracy": 0.1792452830188679,
+    "precision": 0.03212887148451406,
+    "recall": 0.1792452830188679,
+    "f1_score": 0.054490566037735846,
+    "train_time_seconds": 354.4054846763611,
+    "inference_time_seconds": 2.4333786964416504,
+    "model_size_mb": 25.780494689941406
+}
